@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Communication plan template: sponsor, steering group, project team and business users covered, every Active row with a feedback route, and a named bad-news escalation route">
+  <rect width="1200" height="560" fill="#173F5F"/>
+  <rect y="470" width="1200" height="90" fill="#102C43"/>
+  <text x="64" y="92" font-family="Verdana, Geneva, sans-serif" font-size="54" font-weight="bold" fill="#FFFFFF">Communication plan template</text>
+  <text x="64" y="140" font-family="Verdana, Geneva, sans-serif" font-size="26" fill="#C9DCEB">Who gets what, when, from whom — and where bad news goes.</text>
+  <g font-family="Verdana, Geneva, sans-serif">
+    <rect x="64" y="190" width="320" height="220" rx="16" fill="#FFFFFF"/>
+    <rect x="64" y="190" width="320" height="14" rx="7" fill="#137333"/>
+    <text x="92" y="256" font-size="24" font-weight="bold" fill="#173F5F">Sponsor + steering</text>
+    <text x="92" y="302" font-size="20" fill="#3C4043">Covered on a rhythm,</text>
+    <text x="92" y="332" font-size="20" fill="#3C4043">not by corridor.</text>
+    <text x="92" y="382" font-size="20" fill="#137333">No sponsor row? No pass.</text>
+    <rect x="440" y="190" width="320" height="220" rx="16" fill="#FFFFFF"/>
+    <rect x="440" y="190" width="320" height="14" rx="7" fill="#F2B705"/>
+    <text x="468" y="256" font-size="24" font-weight="bold" fill="#173F5F">Team + users</text>
+    <text x="468" y="302" font-size="20" fill="#3C4043">One owner, one channel,</text>
+    <text x="468" y="332" font-size="20" fill="#3C4043">a way to reply.</text>
+    <text x="468" y="382" font-size="20" fill="#7A4D00">One-way fails the check.</text>
+    <rect x="816" y="190" width="320" height="220" rx="16" fill="#FFFFFF"/>
+    <rect x="816" y="190" width="320" height="14" rx="7" fill="#1B7F79"/>
+    <text x="844" y="256" font-size="24" font-weight="bold" fill="#173F5F">Bad-news route</text>
+    <text x="844" y="302" font-size="20" fill="#3C4043">Escalation named before</text>
+    <text x="844" y="332" font-size="20" fill="#3C4043">the problem arrives.</text>
+    <text x="844" y="382" font-size="20" fill="#1B7F79">No route? NOT READY.</text>
+  </g>
+  <text x="64" y="528" font-family="Verdana, Geneva, sans-serif" font-size="25" font-weight="bold" fill="#FFFFFF">Excel dashboard + validator:  READY  or  NOT READY, every problem named.</text>
+</svg>

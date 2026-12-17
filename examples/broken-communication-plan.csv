@@ -1,0 +1,7 @@
+id,audience,audience_type,purpose,message,channel,frequency,owner,format,feedback_route,escalation_route,next_due,status
+CP-01,,Vendor,Update,Soon,Carrier pigeon,Weekly,TBD,,none,,2026-12-01,Active
+CP-01,Clinic managers,Steering group,Agree go-live readiness and budget decisions,Readiness criteria and budget variance for this month,Email,Monthly,,One-page brief,Reply to this email with decisions,,,Active
+,Reception staff,Other,,,Chat,Fortnightly,team,Chat post,,,20261220,Active
+CP-04,Help desk,Support/operations,Prepare help desk for go-live questions,Known issues and workaround scripts for go-live,Dashboard/report,Daily,Sara Lindqvist,Readiness dashboard,Ticket queue for questions,,2027-02-01,Active
+CP-05,Data protection contact,Regulator/external,Show data handling meets requirements,Data protection checks and audit evidence,Email,Once,David Kim,Formal letter,Named compliance mailbox,,2026-11-01,Active
+CP-06,Help desk,Support/operations,Help desk update,Known issues and workaround scripts for go-live,Chat,Daily,everyone,Chat post,Reply in chat thread,Escalate to IT service manager,2026-12-20,Paused
